@@ -1,0 +1,8 @@
+{
+  "name": "BharatSmart AI",
+  "description": "आपका अपना भारतीय AI असिस्टेंट। चैट करें, प्रश्न पूछें और मैजिक इमोजी बनायें।",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
